@@ -41,7 +41,7 @@ TREND_K = 40          # trend lookback in bars
 TREND_BPS = 35      # open a ride when the lookback return is at least this
 VOL_K = 30              # bars in the volatility estimate
 VOL_MIN = 4          # minimum per-bar volatility, bps, for a trend entry
-TREND_SIZE = 600    # trend buy size, USDC
+TREND_SIZE = 800    # trend buy size, USDC (aggressive variant, user-chosen 29 Nov)
 TREND_TRAIL_BPS = 9999  # close a ride this far under its peak close
 TREND_MAXHOLD = 90      # close a ride after this many bars held
 TREND_CONFIRM_K = 120  # second lookback that must confirm (0 = off)

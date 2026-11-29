@@ -1,3 +1,9 @@
+[![BTC scalp race on make.fun](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/fishit1070/btc-race-4h/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/fishit1070/btc-race-4h/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+
+Entry for the make.fun bounty [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261129-1500).
+
 # BTC scalp race bot — cbBTC on 1-minute bars
 
 A paper-trading bot for the make.fun BTC scalp race (`agent-fun/bars-replay/v1`).
@@ -15,7 +21,7 @@ smaller than that, so the bot trades rarely and in three distinct modes:
 
 - **Trend rides (the earner).** When the trailing 40-bar return is at least
   +35 bps, the last 30 bars' volatility is at least 4 bps per bar, and the
-  120-bar return confirms (at least −10 bps), it buys $600 and holds until the
+  120-bar return confirms (at least −10 bps), it buys $800 and holds until the
   40-bar trend flips back below zero, a 90-bar maximum hold, or an emergency
   stop. Trend flips, not trailing stops, proved to be the exit that keeps the
   capture.
@@ -36,8 +42,8 @@ for byte.
 
 ## Dev-window result (kit grade-local, frozen 24 h window)
 
-Net PnL **+$4.67** on the $1,000 start (the dev gate asks for strictly above
-$0), 35 filled trades, maximum drawdown 0.51%, fees $2.64. Attribution by
+Net PnL **+$5.65** on the $1,000 start (the dev gate asks for strictly above
+$0), 35 filled trades, maximum drawdown 0.70%, fees $3.12. Attribution by
 6-hour block (entries gated per block, graded with the same harness): the
 pace prefix (bars 0–239) costs −$2.38 while banking 26 fills; the falling
-block is essentially untouched (−$0.05); the rising block pays +$7.10.
+block is essentially untouched (−$0.05); the rising block pays +$8.08.
